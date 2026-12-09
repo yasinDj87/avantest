@@ -1,0 +1,281 @@
+@font-face {
+  font-family: "Vazir";
+  src: url("https://cdn.jsdelivr.net/gh/rastikerdar/vazir-font@v30.1.0/dist/Vazir-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazir";
+  src: url("https://cdn.jsdelivr.net/gh/rastikerdar/vazir-font@v30.1.0/dist/Vazir-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazir";
+  src: url("https://cdn.jsdelivr.net/gh/rastikerdar/vazir-font@v30.1.0/dist/Vazir-Bold.woff2") format("woff2");
+  font-weight: 600 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@import "tailwindcss";
+
+@theme {
+  --color-on-background: #1a1b1f;
+  --color-on-tertiary-container: #868381;
+  --color-on-primary: #ffffff;
+  --color-on-primary-fixed-variant: #474646;
+  --color-primary-fixed: #e5e2e1;
+  --color-on-primary-container: #858383;
+  --color-primary-fixed-dim: #c8c6c5;
+  --color-on-secondary: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-pure-white: #FFFFFF;
+  --color-surface-dim: #dbd9df;
+  --color-on-primary-fixed: #1c1b1b;
+  --color-outline-variant: #c4c7c7;
+  --color-error: #ba1a1a;
+  --color-on-tertiary-fixed: #1d1b1a;
+  --color-soft-surface: #F5F5F7;
+  --color-inverse-on-surface: #f1f0f6;
+  --color-tertiary: #000000;
+  --color-luxury-gold: #C5A059;
+  --color-on-secondary-container: #785a1a;
+  --color-secondary-fixed-dim: #e9c176;
+  --color-on-surface: #1a1b1f;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-high: #e9e7ed;
+  --color-secondary-fixed: #ffdea5;
+  --color-surface-variant: #e3e2e7;
+  --color-surface-container: #efedf3;
+  --color-secondary: #775a19;
+  --color-primary: #000000;
+  --color-tertiary-fixed-dim: #cac6c3;
+  --color-on-secondary-fixed: #261900;
+  --color-surface-bright: #faf8fe;
+  --color-on-surface-variant: #444748;
+  --color-background: #faf8fe;
+  --color-inverse-primary: #c8c6c5;
+  --color-tertiary-fixed: #e6e1df;
+  --color-inverse-surface: #2f3034;
+  --color-outline: #747878;
+  --color-tertiary-container: #1d1b1a;
+  --color-secondary-container: #fed488;
+  --color-on-error-container: #93000a;
+  --color-surface-container-highest: #e3e2e7;
+  --color-on-tertiary-fixed-variant: #484645;
+  --color-surface-container-low: #f4f3f8;
+  --color-deep-charcoal: #1D1D1F;
+  --color-on-error: #ffffff;
+  --color-on-tertiary: #ffffff;
+  --color-surface-tint: #5f5e5e;
+  --color-on-secondary-fixed-variant: #5d4201;
+  --color-surface: #faf8fe;
+  --color-primary-container: #1c1b1b;
+
+  --spacing-space-xs: 0.25rem;
+  --spacing-space-sm: 0.5rem;
+  --spacing-space-md: 1rem;
+  --spacing-gutter: 1.5rem;
+  --spacing-space-lg: 2rem;
+  --spacing-margin: 2rem;
+  --spacing-space-xl: 4rem;
+
+  --font-sans: "Vazir", "Vazirmatn";
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: "Vazir", "Vazirmatn";
+    overscroll-behavior: none;
+    scroll-behavior: smooth;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.font-display-lg {
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  line-height: 1.28;
+  letter-spacing: -0.02em;
+  font-weight: 800;
+}
+
+.font-headline-lg {
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+  line-height: 1.35;
+  letter-spacing: -0.015em;
+  font-weight: 700;
+}
+
+.font-headline-md {
+  font-size: 1.75rem;
+  line-height: 2.375rem;
+  font-weight: 700;
+}
+
+.font-headline-sm {
+  font-size: 1.375rem;
+  line-height: 2rem;
+  font-weight: 600;
+}
+
+.font-title-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+  font-weight: 600;
+}
+
+.font-body-lg {
+  font-size: 1.0625rem;
+  line-height: 1.75rem;
+  font-weight: 400;
+}
+
+.font-body-md {
+  font-size: 0.9375rem;
+  line-height: 1.5rem;
+  font-weight: 400;
+}
+
+.font-label-lg {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+}
+
+.font-label-md {
+  font-size: 0.75rem;
+  line-height: 1.125rem;
+  font-weight: 500;
+}
+
+.font-label-sm {
+  font-size: 0.6875rem;
+  line-height: 1rem;
+  font-weight: 500;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  user-select: none;
+}
+
+.material-symbols-filled {
+  font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
+  user-select: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media print {
+  header,
+  aside,
+  .no-print {
+    display: none !important;
+  }
+}
+
+/* Luxury 3D & Swiss-Precision Motion */
+.nav-link-luxury {
+  position: relative;
+}
+.nav-link-luxury::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  inset-inline-start: 0;
+  width: 0;
+  height: 1.5px;
+  background-color: #C5A059;
+  transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.nav-link-luxury:hover::after,
+.nav-link-luxury[aria-current="page"]::after {
+  width: 100%;
+}
+
+.btn-luxury-glow {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.3s ease;
+}
+.btn-luxury-glow:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px -5px rgba(197, 160, 89, 0.28), 0 4px 10px -2px rgba(0, 0, 0, 0.15);
+}
+
+.card-luxury {
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.card-luxury:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 45px -12px rgba(26, 27, 31, 0.12), 0 0 0 1px rgba(197, 160, 89, 0.18);
+}
+
+@keyframes heroFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+.hero-float-layer {
+  animation: heroFloat 7s ease-in-out infinite;
+}
+
+@keyframes particleDrift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.25;
+  }
+  50% {
+    transform: translate3d(12px, -18px, 0);
+    opacity: 0.55;
+  }
+}
+.ambient-particle {
+  animation: particleDrift 9s ease-in-out infinite;
+}
+
+/* Scroll Reveal */
+.reveal-item {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal-item.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-float-layer,
+  .ambient-particle {
+    animation: none !important;
+  }
+  .reveal-item {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .btn-luxury-glow:hover,
+  .card-luxury:hover {
+    transform: none !important;
+  }
+}
+

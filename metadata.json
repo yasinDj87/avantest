@@ -1,0 +1,6 @@
+{
+  "name": "آوان (AVAN) — بوتیک تخصصی ساعت‌های لوکس",
+  "description": "بوتیک مستقل ساعت‌های لوکس و کلکسیونی آوان (AVAN) با تمرکز بر شاهکارهای مکانیکی، پروفایل کاربری و پنل مدیریت پیشرفته.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
